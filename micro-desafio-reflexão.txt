@@ -1,0 +1,13 @@
+Objeto : Celular
+
+Características/ Atributos:
+
+Cor : Preto
+Marca : Samsung
+Modelo: A55
+
+Métodos/Funções:
+
+Tirar fotos
+Ligar/desligar
+Fazer ligações
